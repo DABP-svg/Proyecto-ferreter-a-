@@ -1,0 +1,6 @@
+{
+  "name": "FerreCastor — Suministro Técnico e Inventario Multirrubro",
+  "description": "Plataforma web de gestión de inventario multirrubro, catálogo técnico, conversión de unidades de medida, cotizador de obra y control administrativo para FerreCastor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
